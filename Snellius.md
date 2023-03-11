@@ -1,3 +1,5 @@
-## How to run AMUSE on the Snellius (https://servicedesk.surf.nl/wiki/display/WIKI/Snellius) supercomputer
+## How to run AMUSE on the Snellius supercomputer
 
-(tba)
+Snellius (https://servicedesk.surf.nl/wiki/display/WIKI/Snellius) is the Dutch national supercomputer.
+
+(instructions tba)
