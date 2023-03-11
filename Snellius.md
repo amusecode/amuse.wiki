@@ -2,4 +2,8 @@
 
 Snellius (https://servicedesk.surf.nl/wiki/display/WIKI/Snellius) is the Dutch national supercomputer.
 
-(instructions tba)
+(Placeholder, instructions TBA!)
+You will need to add the following to your script:
+```
+module load ...
+```
