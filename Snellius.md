@@ -37,6 +37,8 @@ Create a file (e.g. `test.sh`) with the contents below:
 #SBATCH -p thin
 # #SBATCH -p fat
 # #SBATCH -p gpu
+# When using the 'gpu' queue, specify the number of gpus
+# #SBATCH --gpus-per-node=1
 # Write stdout/stderr to these files
 #SBATCH --output=slurm_%j.out
 #SBATCH --error=slurm_%j.out
