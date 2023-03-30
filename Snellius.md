@@ -3,7 +3,7 @@
 Snellius (https://servicedesk.surf.nl/wiki/display/WIKI/Snellius) is the Dutch national supercomputer.
 
 ### Installing AMUSE on Snellius:
-```
+```sh
 module load 2020 fosscuda/2020a
 git clone https://github.com/amusecode/amuse.git
 cd amuse
